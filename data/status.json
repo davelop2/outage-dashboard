@@ -1,446 +1,446 @@
 {
-  "generated_at": "2026-12-29T18:10:20.218829+00:00",
+  "generated_at": "2026-12-29T18:15:21.394708+00:00",
   "services": {
     "m365_exchange_online": {
       "name": "Microsoft 365 — Exchange Online",
       "status": "degraded",
-      "detail": "Some users may incorrectly see PM.File items when searching in Outlook on the web; Admins may be unable to perform tenant-to-tenant migrations in Exchange Online",
+      "detail": "Some users may incorrectly see PM.File items when searching in Outlook on the web; Admins may be unable to perform tenant-to-tenant migrations in Exchange Online; Some users may experience failures when accessing their mailbox across multiple Exchange Online connection methods",
       "status_url": "https://admin.microsoft.com/adminportal/home#/servicehealth",
-      "checked_at": "2026-12-29T18:10:20.837563+00:00"
+      "checked_at": "2026-12-29T18:15:23.475238+00:00"
     },
     "m365_microsoft_entra": {
       "name": "Microsoft 365 — Microsoft Entra",
       "status": "operational",
       "detail": "Graph status: serviceOperational",
       "status_url": "https://admin.microsoft.com/adminportal/home#/servicehealth",
-      "checked_at": "2026-12-29T18:10:20.837583+00:00"
+      "checked_at": "2026-12-29T18:15:23.475259+00:00"
     },
     "m365_microsoft_365_suite": {
       "name": "Microsoft 365 — Microsoft 365 suite",
       "status": "degraded",
       "detail": "Some users may be unable to view organization information in multiple Microsoft 365 services; Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted; Some admins may be unable to change devices from one update channel to another for Microsoft 365 Apps",
       "status_url": "https://admin.microsoft.com/adminportal/home#/servicehealth",
-      "checked_at": "2026-12-29T18:10:20.837591+00:00"
+      "checked_at": "2026-12-29T18:15:23.475266+00:00"
     },
     "m365_sharepoint_online": {
       "name": "Microsoft 365 — SharePoint Online",
       "status": "operational",
       "detail": "Graph status: serviceOperational",
       "status_url": "https://admin.microsoft.com/adminportal/home#/servicehealth",
-      "checked_at": "2026-12-29T18:10:20.837595+00:00"
+      "checked_at": "2026-12-29T18:15:23.475271+00:00"
     },
     "m365_dynamics_365_apps": {
       "name": "Microsoft 365 — Dynamics 365 Apps",
       "status": "operational",
       "detail": "Graph status: serviceOperational",
       "status_url": "https://admin.microsoft.com/adminportal/home#/servicehealth",
-      "checked_at": "2026-12-29T18:10:20.837599+00:00"
+      "checked_at": "2026-12-29T18:15:23.475274+00:00"
     },
     "m365_basic_mobility_and_security": {
       "name": "Microsoft 365 — Basic Mobility and Security",
       "status": "operational",
       "detail": "Graph status: serviceOperational",
       "status_url": "https://admin.microsoft.com/adminportal/home#/servicehealth",
-      "checked_at": "2026-12-29T18:10:20.837603+00:00"
+      "checked_at": "2026-12-29T18:15:23.475278+00:00"
     },
     "m365_planner": {
       "name": "Microsoft 365 — Planner",
       "status": "operational",
       "detail": "Graph status: serviceOperational",
       "status_url": "https://admin.microsoft.com/adminportal/home#/servicehealth",
-      "checked_at": "2026-12-29T18:10:20.837607+00:00"
+      "checked_at": "2026-12-29T18:15:23.475282+00:00"
     },
     "m365_sway": {
       "name": "Microsoft 365 — Sway",
       "status": "operational",
       "detail": "Graph status: serviceOperational",
       "status_url": "https://admin.microsoft.com/adminportal/home#/servicehealth",
-      "checked_at": "2026-12-29T18:10:20.837610+00:00"
+      "checked_at": "2026-12-29T18:15:23.475286+00:00"
     },
     "m365_power_bi": {
       "name": "Microsoft 365 — Power BI",
       "status": "operational",
       "detail": "Graph status: serviceOperational",
       "status_url": "https://admin.microsoft.com/adminportal/home#/servicehealth",
-      "checked_at": "2026-12-29T18:10:20.837614+00:00"
+      "checked_at": "2026-12-29T18:15:23.475289+00:00"
     },
     "m365_microsoft_intune": {
       "name": "Microsoft 365 — Microsoft Intune",
       "status": "degraded",
       "detail": "Admins may see some stale or incomplete Microsoft Intune Data Warehouse policy reporting data",
       "status_url": "https://admin.microsoft.com/adminportal/home#/servicehealth",
-      "checked_at": "2026-12-29T18:10:20.837618+00:00"
+      "checked_at": "2026-12-29T18:15:23.475293+00:00"
     },
     "m365_microsoft_onedrive": {
       "name": "Microsoft 365 — Microsoft OneDrive",
       "status": "operational",
       "detail": "Graph status: serviceOperational",
       "status_url": "https://admin.microsoft.com/adminportal/home#/servicehealth",
-      "checked_at": "2026-12-29T18:10:20.837622+00:00"
+      "checked_at": "2026-12-29T18:15:23.475297+00:00"
     },
     "m365_microsoft_teams": {
       "name": "Microsoft 365 — Microsoft Teams",
       "status": "degraded",
       "detail": "Users may be unable to add internal contacts to their speed dial or People app in Microsoft Teams",
       "status_url": "https://admin.microsoft.com/adminportal/home#/servicehealth",
-      "checked_at": "2026-12-29T18:10:20.837626+00:00"
+      "checked_at": "2026-12-29T18:15:23.475301+00:00"
     },
     "m365_microsoft_bookings": {
       "name": "Microsoft 365 — Microsoft Bookings",
       "status": "operational",
       "detail": "Graph status: serviceOperational",
       "status_url": "https://admin.microsoft.com/adminportal/home#/servicehealth",
-      "checked_at": "2026-12-29T18:10:20.837630+00:00"
+      "checked_at": "2026-12-29T18:15:23.475304+00:00"
     },
     "m365_microsoft_365_for_the_web": {
       "name": "Microsoft 365 — Microsoft 365 for the web",
       "status": "degraded",
       "detail": "Graph status: serviceDegradation",
       "status_url": "https://admin.microsoft.com/adminportal/home#/servicehealth",
-      "checked_at": "2026-12-29T18:10:20.837633+00:00"
+      "checked_at": "2026-12-29T18:15:23.475308+00:00"
     },
     "m365_microsoft_365_apps": {
       "name": "Microsoft 365 — Microsoft 365 apps",
       "status": "degraded",
       "detail": "Graph status: serviceDegradation",
       "status_url": "https://admin.microsoft.com/adminportal/home#/servicehealth",
-      "checked_at": "2026-12-29T18:10:20.837637+00:00"
+      "checked_at": "2026-12-29T18:15:23.475311+00:00"
     },
     "m365_power_apps": {
       "name": "Microsoft 365 — Power Apps",
       "status": "operational",
       "detail": "Graph status: serviceOperational",
       "status_url": "https://admin.microsoft.com/adminportal/home#/servicehealth",
-      "checked_at": "2026-12-29T18:10:20.837640+00:00"
+      "checked_at": "2026-12-29T18:15:23.475315+00:00"
     },
     "m365_power_apps_in_microsoft_365": {
       "name": "Microsoft 365 — Power Apps in Microsoft 365",
       "status": "operational",
       "detail": "Graph status: serviceOperational",
       "status_url": "https://admin.microsoft.com/adminportal/home#/servicehealth",
-      "checked_at": "2026-12-29T18:10:20.837644+00:00"
+      "checked_at": "2026-12-29T18:15:23.475319+00:00"
     },
     "m365_microsoft_power_automate": {
       "name": "Microsoft 365 — Microsoft Power Automate",
       "status": "operational",
       "detail": "Graph status: serviceOperational",
       "status_url": "https://admin.microsoft.com/adminportal/home#/servicehealth",
-      "checked_at": "2026-12-29T18:10:20.837647+00:00"
+      "checked_at": "2026-12-29T18:15:23.475322+00:00"
     },
     "m365_microsoft_power_automate_in_microsoft_365": {
       "name": "Microsoft 365 — Microsoft Power Automate in Microsoft 365",
       "status": "operational",
       "detail": "Graph status: serviceOperational",
       "status_url": "https://admin.microsoft.com/adminportal/home#/servicehealth",
-      "checked_at": "2026-12-29T18:10:20.837651+00:00"
+      "checked_at": "2026-12-29T18:15:23.475326+00:00"
     },
     "m365_microsoft_forms": {
       "name": "Microsoft 365 — Microsoft Forms",
       "status": "operational",
       "detail": "Graph status: serviceOperational",
       "status_url": "https://admin.microsoft.com/adminportal/home#/servicehealth",
-      "checked_at": "2026-12-29T18:10:20.837655+00:00"
+      "checked_at": "2026-12-29T18:15:23.475329+00:00"
     },
     "m365_microsoft_defender_xdr": {
       "name": "Microsoft 365 — Microsoft Defender XDR",
       "status": "operational",
       "detail": "Graph status: serviceOperational",
       "status_url": "https://admin.microsoft.com/adminportal/home#/servicehealth",
-      "checked_at": "2026-12-29T18:10:20.837659+00:00"
+      "checked_at": "2026-12-29T18:15:23.475333+00:00"
     },
     "m365_project_for_the_web": {
       "name": "Microsoft 365 — Project for the web",
       "status": "operational",
       "detail": "Graph status: serviceOperational",
       "status_url": "https://admin.microsoft.com/adminportal/home#/servicehealth",
-      "checked_at": "2026-12-29T18:10:20.837662+00:00"
+      "checked_at": "2026-12-29T18:15:23.475336+00:00"
     },
     "m365_microsoft_stream": {
       "name": "Microsoft 365 — Microsoft Stream",
       "status": "operational",
       "detail": "Graph status: serviceOperational",
       "status_url": "https://admin.microsoft.com/adminportal/home#/servicehealth",
-      "checked_at": "2026-12-29T18:10:20.837666+00:00"
+      "checked_at": "2026-12-29T18:15:23.475341+00:00"
     },
     "m365_universal_print": {
       "name": "Microsoft 365 — Universal Print",
       "status": "operational",
       "detail": "Graph status: serviceOperational",
       "status_url": "https://admin.microsoft.com/adminportal/home#/servicehealth",
-      "checked_at": "2026-12-29T18:10:20.837669+00:00"
+      "checked_at": "2026-12-29T18:15:23.475345+00:00"
     },
     "m365_microsoft_viva": {
       "name": "Microsoft 365 — Microsoft Viva",
       "status": "operational",
       "detail": "Graph status: serviceOperational",
       "status_url": "https://admin.microsoft.com/adminportal/home#/servicehealth",
-      "checked_at": "2026-12-29T18:10:20.837676+00:00"
+      "checked_at": "2026-12-29T18:15:23.475353+00:00"
     },
     "m365_windows_autopatch": {
       "name": "Microsoft 365 — Windows Autopatch",
       "status": "operational",
       "detail": "Graph status: serviceOperational",
       "status_url": "https://admin.microsoft.com/adminportal/home#/servicehealth",
-      "checked_at": "2026-12-29T18:10:20.837682+00:00"
+      "checked_at": "2026-12-29T18:15:23.475359+00:00"
     },
     "m365_microsoft_dataverse": {
       "name": "Microsoft 365 — Microsoft Dataverse",
       "status": "operational",
       "detail": "Graph status: serviceOperational",
       "status_url": "https://admin.microsoft.com/adminportal/home#/servicehealth",
-      "checked_at": "2026-12-29T18:10:20.837685+00:00"
+      "checked_at": "2026-12-29T18:15:23.475362+00:00"
     },
     "m365_power_platform": {
       "name": "Microsoft 365 — Power Platform",
       "status": "operational",
       "detail": "Graph status: serviceOperational",
       "status_url": "https://admin.microsoft.com/adminportal/home#/servicehealth",
-      "checked_at": "2026-12-29T18:10:20.837688+00:00"
+      "checked_at": "2026-12-29T18:15:23.475368+00:00"
     },
     "m365_microsoft_copilot_(microsoft_365)": {
       "name": "Microsoft 365 — Microsoft Copilot (Microsoft 365)",
       "status": "operational",
       "detail": "Graph status: serviceOperational",
       "status_url": "https://admin.microsoft.com/adminportal/home#/servicehealth",
-      "checked_at": "2026-12-29T18:10:20.837694+00:00"
+      "checked_at": "2026-12-29T18:15:23.475372+00:00"
     },
     "m365_microsoft_purview": {
       "name": "Microsoft 365 — Microsoft Purview",
       "status": "degraded",
       "detail": "Admins may encounter delays in accessing audit log data results in Microsoft Purview Audit",
       "status_url": "https://admin.microsoft.com/adminportal/home#/servicehealth",
-      "checked_at": "2026-12-29T18:10:20.837698+00:00"
+      "checked_at": "2026-12-29T18:15:23.475375+00:00"
     },
     "m365_microsoft_clipchamp_": {
       "name": "Microsoft 365 — Microsoft Clipchamp ",
       "status": "operational",
       "detail": "Graph status: serviceOperational",
       "status_url": "https://admin.microsoft.com/adminportal/home#/servicehealth",
-      "checked_at": "2026-12-29T18:10:20.837701+00:00"
+      "checked_at": "2026-12-29T18:15:23.475379+00:00"
     },
     "m365_microsoft_365_copilot_chat": {
       "name": "Microsoft 365 — Microsoft 365 Copilot Chat",
       "status": "operational",
       "detail": "Graph status: serviceOperational",
       "status_url": "https://admin.microsoft.com/adminportal/home#/servicehealth",
-      "checked_at": "2026-12-29T18:10:20.837705+00:00"
+      "checked_at": "2026-12-29T18:15:23.475382+00:00"
     },
     "m365_microsoft_copilot_(power_platform)": {
       "name": "Microsoft 365 — Microsoft Copilot (Power Platform)",
       "status": "operational",
       "detail": "Graph status: serviceOperational",
       "status_url": "https://admin.microsoft.com/adminportal/home#/servicehealth",
-      "checked_at": "2026-12-29T18:10:20.837709+00:00"
+      "checked_at": "2026-12-29T18:15:23.475385+00:00"
     },
     "adobe": {
       "name": "Adobe (Creative Cloud & Document Cloud)",
       "status": "operational",
       "detail": "No open incidents reported",
       "status_url": "https://status.adobe.com",
-      "checked_at": "2026-12-29T18:10:20.218829+00:00"
+      "checked_at": "2026-12-29T18:15:21.394708+00:00"
     },
     "asana": {
       "name": "Asana",
       "status": "operational",
       "detail": "All Systems Operational",
       "status_url": "https://status.asana.com",
-      "checked_at": "2026-12-29T18:10:20.218829+00:00"
+      "checked_at": "2026-12-29T18:15:21.394708+00:00"
     },
     "frameio": {
       "name": "Frame.io",
       "status": "operational",
       "detail": "All Systems Operational",
       "status_url": "https://status.frame.io",
-      "checked_at": "2026-12-29T18:10:20.218829+00:00"
+      "checked_at": "2026-12-29T18:15:21.394708+00:00"
     },
     "jira_atlassian": {
       "name": "Jira / Atlassian",
       "status": "operational",
       "detail": "All Systems Operational",
       "status_url": "https://status.atlassian.com",
-      "checked_at": "2026-12-29T18:10:20.218829+00:00"
+      "checked_at": "2026-12-29T18:15:21.394708+00:00"
     },
     "docusign": {
       "name": "DocuSign",
       "status": "manual",
       "detail": "No stable public API available. Check manually via the link.",
       "status_url": "https://status.docusign.com",
-      "checked_at": "2026-12-29T18:10:20.218829+00:00"
+      "checked_at": "2026-12-29T18:15:21.394708+00:00"
     },
     "salesforce_aba": {
       "name": "Salesforce — ABA Centers (USA470)",
       "status": "operational",
       "detail": "Available",
       "status_url": "https://status.salesforce.com/instances/USA470",
-      "checked_at": "2026-12-29T18:10:20.218829+00:00"
+      "checked_at": "2026-12-29T18:15:21.394708+00:00"
     },
     "salesforce_marquis": {
       "name": "Salesforce — Marquis MD (USA374)",
       "status": "operational",
       "detail": "Available",
       "status_url": "https://status.salesforce.com/instances/USA374",
-      "checked_at": "2026-12-29T18:10:20.218829+00:00"
+      "checked_at": "2026-12-29T18:15:21.394708+00:00"
     },
     "servicenow": {
       "name": "ServiceNow",
       "status": "operational",
       "detail": "All Systems Operational",
       "status_url": "https://servicenow.statuspage.io",
-      "checked_at": "2026-12-29T18:10:20.218829+00:00"
+      "checked_at": "2026-12-29T18:15:21.394708+00:00"
     },
     "tableau": {
       "name": "Tableau Cloud",
       "status": "operational",
       "detail": "Available",
       "status_url": "https://status.salesforce.com/products/Tableau",
-      "checked_at": "2026-12-29T18:10:20.218829+00:00"
+      "checked_at": "2026-12-29T18:15:21.394708+00:00"
     },
     "zoom": {
       "name": "Zoom",
       "status": "operational",
       "detail": "All Systems Operational",
       "status_url": "https://status.zoom.us",
-      "checked_at": "2026-12-29T18:10:20.218829+00:00"
+      "checked_at": "2026-12-29T18:15:21.394708+00:00"
     },
     "apple_business_manager": {
       "name": "Apple Business Manager",
       "status": "operational",
       "detail": "Apple Business: no current issues reported",
       "status_url": "https://www.apple.com/support/systemstatus/",
-      "checked_at": "2026-12-29T18:10:20.218829+00:00"
+      "checked_at": "2026-12-29T18:15:21.394708+00:00"
     },
     "calltrackingmetrics": {
       "name": "Call Tracking Metrics",
       "status": "manual",
       "detail": "Their status page blocks automated requests from cloud/datacenter IPs (Cloudflare-style bot protection) — confirmed after multiple approaches. Check manually via the link.",
       "status_url": "https://status.calltrackingmetrics.com",
-      "checked_at": "2026-12-29T18:10:20.218829+00:00"
+      "checked_at": "2026-12-29T18:15:21.394708+00:00"
     },
     "checkpoint": {
       "name": "Check Point (USA)",
       "status": "operational",
       "detail": "All matched regions operational (57 component(s))",
       "status_url": "https://status.checkpoint.com",
-      "checked_at": "2026-12-29T18:10:20.218829+00:00"
+      "checked_at": "2026-12-29T18:15:21.394708+00:00"
     },
     "dashlane": {
       "name": "Dashlane",
       "status": "manual",
       "detail": "Their status page (Status.io) embeds data directly in the page rather than a discoverable public API endpoint. Check manually via the link.",
       "status_url": "https://status.dashlane.com",
-      "checked_at": "2026-12-29T18:10:20.218829+00:00"
+      "checked_at": "2026-12-29T18:15:21.394708+00:00"
     },
     "databricks": {
       "name": "Databricks (USA)",
       "status": "operational",
       "detail": "All matched regions operational",
       "status_url": "https://status.azuredatabricks.net",
-      "checked_at": "2026-12-29T18:10:20.218829+00:00"
+      "checked_at": "2026-12-29T18:15:21.394708+00:00"
     },
     "godaddy": {
       "name": "GoDaddy",
       "status": "operational",
       "detail": "All Systems Operational",
       "status_url": "https://status.godaddy.com",
-      "checked_at": "2026-12-29T18:10:20.218829+00:00"
+      "checked_at": "2026-12-29T18:15:21.394708+00:00"
     },
     "ensora": {
       "name": "Ensora",
       "status": "manual",
       "detail": "Hosted on a community platform (not a standard status API). Check manually via the link.",
       "status_url": "https://experience.ensorahealth.com/p/status-eh",
-      "checked_at": "2026-12-29T18:10:20.218829+00:00"
+      "checked_at": "2026-12-29T18:15:21.394708+00:00"
     },
     "foxit": {
       "name": "Foxit",
       "status": "manual",
       "detail": "No stable public API found. Check manually via the link.",
       "status_url": "https://status.foxit.com",
-      "checked_at": "2026-12-29T18:10:20.218829+00:00"
+      "checked_at": "2026-12-29T18:15:21.394708+00:00"
     },
     "github": {
       "name": "GitHub",
       "status": "operational",
       "detail": "All Systems Operational",
       "status_url": "https://www.githubstatus.com",
-      "checked_at": "2026-12-29T18:10:20.218829+00:00"
+      "checked_at": "2026-12-29T18:15:21.394708+00:00"
     },
     "snowflake": {
       "name": "Snowflake (USA)",
       "status": "operational",
       "detail": "All matched regions operational (125 component(s))",
       "status_url": "https://status.snowflake.com",
-      "checked_at": "2026-12-29T18:10:20.218829+00:00"
+      "checked_at": "2026-12-29T18:15:21.394708+00:00"
     },
     "smartsheet": {
       "name": "Smartsheet",
       "status": "operational",
       "detail": "All Systems Operational",
       "status_url": "https://status.smartsheet.com",
-      "checked_at": "2026-12-29T18:10:20.218829+00:00"
+      "checked_at": "2026-12-29T18:15:21.394708+00:00"
     },
     "workato": {
       "name": "Workato",
       "status": "operational",
       "detail": "All Systems Operational",
       "status_url": "https://status.workato.com",
-      "checked_at": "2026-12-29T18:10:20.218829+00:00"
+      "checked_at": "2026-12-29T18:15:21.394708+00:00"
     },
     "teamviewer": {
       "name": "TeamViewer",
       "status": "operational",
       "detail": "All Systems Operational",
       "status_url": "https://status.teamviewer.com",
-      "checked_at": "2026-12-29T18:10:20.218829+00:00"
+      "checked_at": "2026-12-29T18:15:21.394708+00:00"
     },
     "sentinelone": {
       "name": "SentinelOne",
       "status": "operational",
       "detail": "All Systems Operational",
       "status_url": "https://status.sentinelone.com",
-      "checked_at": "2026-12-29T18:10:20.218829+00:00"
+      "checked_at": "2026-12-29T18:15:21.394708+00:00"
     },
     "rubrik": {
       "name": "Rubrik",
       "status": "operational",
       "detail": "All Systems Operational",
       "status_url": "https://status.rubrik.com",
-      "checked_at": "2026-12-29T18:10:20.218829+00:00"
+      "checked_at": "2026-12-29T18:15:21.394708+00:00"
     },
     "knowbe4": {
       "name": "KnowBe4",
       "status": "operational",
       "detail": "All Systems Operational",
       "status_url": "https://status.knowbe4.com",
-      "checked_at": "2026-12-29T18:10:20.218829+00:00"
+      "checked_at": "2026-12-29T18:15:21.394708+00:00"
     },
     "claude": {
       "name": "Claude (Anthropic)",
       "status": "operational",
       "detail": "All Systems Operational",
       "status_url": "https://status.anthropic.com",
-      "checked_at": "2026-12-29T18:10:20.218829+00:00"
+      "checked_at": "2026-12-29T18:15:21.394708+00:00"
     },
     "meraki": {
       "name": "Cisco Meraki (USA)",
       "status": "operational",
       "detail": "All matched regions operational (9 component(s))",
       "status_url": "https://status.meraki.net",
-      "checked_at": "2026-12-29T18:10:20.218829+00:00"
+      "checked_at": "2026-12-29T18:15:21.394708+00:00"
     },
     "collaboratemd": {
       "name": "CollaborateMD",
       "status": "operational",
       "detail": "All Systems Operational",
       "status_url": "https://collaboratemd.statuspage.io",
-      "checked_at": "2026-12-29T18:10:20.218829+00:00"
+      "checked_at": "2026-12-29T18:15:21.394708+00:00"
     },
     "workable": {
       "name": "Workable",
       "status": "operational",
       "detail": "All Systems Operational",
       "status_url": "https://workable.statuspage.io",
-      "checked_at": "2026-12-29T18:10:20.218829+00:00"
+      "checked_at": "2026-12-29T18:15:21.394708+00:00"
     }
   }
 }
